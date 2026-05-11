@@ -38,4 +38,4 @@ No additional setup or dependencies are required as this is a static HTML/CSS si
 If you'd like to contribute to this project, please fork the repository and submit a pull request with your changes.
 
 ## Contact
-For questions or inquiries, please email mayordeleke@gmail.com.
+- For questions or inquiries, please email mayordeleke@gmail.com.
